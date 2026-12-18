@@ -1,0 +1,17 @@
+{
+  "name": "ctr-viac-arbitration-litigation-prep",
+  "displayName": "Chuẩn bị hồ sơ khởi kiện Trọng tài thương mại VIAC hoặc Tòa án nhân dân",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-viac-arbitration-litigation-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ khởi kiện Trọng tài thương mại VIAC hoặc Tòa án nhân dân - rà soát điều kiện khởi kiện, kiểm tra thời hiệu | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-viac-arbitration-litigation-prep cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-viac-arbitration-litigation-prep"
+  ]
+}
